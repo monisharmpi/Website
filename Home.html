@@ -1,0 +1,755 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./css/bootstrap.min.css">
+    <style>
+      body{font-family: Arial, Helvetica, sans-serif;}
+      .content{letter-spacing: 10px; padding-bottom: 15px; font-size: 15px;}
+      .sale-badge {background-color: #83B738; color: white; padding: 5px 10px; font-size: 11px; position: absolute; top: 12px; right: 12px;}
+      .product-title {font-size: 14px; font-weight: 600; color: #333;}
+      .new-price {color: #d68a24; font-weight: bold;}
+      .old-price {color: #999; font-size: 13px;}
+      .card{border: none;}
+    </style>
+
+</head>
+<body>
+<div class="container-fluid border-bottom bg-white py-2">
+  <div class="container-fluid px-4 px-md-5">
+    <div class="row align-items-center">
+
+      <!-- Left Side -->
+      <div class="col-6">
+        <small class="text-secondary">
+          <i class="bi bi-file-text me-2"></i>
+          Add anything here or just remove it...
+        </small>
+      </div>
+
+      <!-- Right Side -->
+      <div class="col-6 d-flex justify-content-end align-items-center gap-3">
+
+        <!-- Language Dropdown -->
+        <div class="dropdown language-dropdown">
+          <a href="#" class="text-dark text-decoration-none dropdown-toggle"
+            data-bs-toggle="dropdown">
+            English
+          </a>
+
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="#">English</a></li>
+            <li><a class="dropdown-item" href="#">Bangla</a></li>
+          </ul>
+        </div>
+
+        <div class="vr"></div>
+
+        <!-- Currency -->
+        <div class="dropdown">
+          <a href="#" class="text-dark text-decoration-none dropdown-toggle"
+            data-bs-toggle="dropdown">
+            US Dollar
+          </a>
+
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="#">US Dollar</a></li>
+            <li><a class="dropdown-item" href="#">BD Taka</a></li>
+          </ul>
+        </div>
+
+        <div class="vr"></div>
+
+        <!-- Login Modal Button -->
+        <a href="#" class="text-dark text-decoration-none"
+          data-bs-toggle="modal" data-bs-target="#ModalID">
+          <i class="bi bi-person-circle me-1"></i>
+          Login / Register
+        </a>
+
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="modal" id="modalID">
+            <div class="modal-dialog modal-dialog-centered w-75 mx-auto" >
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h5 class="modal-title fw-bold">Log in to ShopBloom </h5>
+                        <button class="btn-close" data-bs-dismiss="modal"></button>
+                    </div>
+                    <div class="modal-body">
+                        <form>
+                            <label class="form-label">Email address</label> 
+                            <input type="email" class="form-control" placeholder="you@example.com"><br>
+                            <label class="form-label">Password</label> 
+                            <input type="password" class="form-control fw-bolder" placeholder="********"><br>
+                            <div class="form-check">
+                                <!-- <input type="checkbox" class="form-check-input">  -->
+                                <label class="form-check-label"><input type="checkbox" class="form-check-input"> Remember me</label>
+                            </div>
+                        </form>
+                    </div>
+                    <div class="modal-footer">
+                        <button class="btn btn-secondary" data-bs-dismiss="modal">Cancel</button>
+                        <button class="btn btn-success">Log in</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+  <nav class="navbar navbar-expand-lg bg-white sticky-top shadow-sm">
+    <div class="container-fluid px-4 px-md-5">
+      <a class="navbar-brand" href="#"><img src="./WhatsApp Image 2026-12-04 at 11.58.28 AM.jpeg" alt="" style="width: 90px; height: 90px;" class="rounded-circle"></a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarColor04" aria-controls="navbarColor04" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarColor04">
+        <ul class="navbar-nav me-auto mx-auto">
+          <li class="nav-item">
+            <a class="nav-link active" href="Home">Home
+              <span class="visually-hidden">(current)</span>
+            </a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="Shop.html">Shop</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="contact.html">Contacts</a>
+          </li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="Pages.html" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+              Pages
+            </a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item text-dark" href="#">My Account</a></li>
+              <li><a class="dropdown-item text-dark" href="#">About Us</a></li>
+            </ul>
+          </li>
+          
+        </ul>
+        
+    
+      <div class="d-flex align-items-center gap-4 my-2 my-lg-0">
+        
+        
+        <a href="#" class="text-dark" title="Categories">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3">
+            <circle cx="5" cy="5" r="1.5"/>
+            <circle cx="12" cy="5" r="1.5"/>
+            <circle cx="19" cy="5" r="1.5"/>
+            <circle cx="5" cy="12" r="1.5"/>
+            <circle cx="12" cy="12" r="1.5"/>
+            <circle cx="19" cy="12" r="1.5"/>
+            <circle cx="5" cy="19" r="1.5"/>
+            <circle cx="12" cy="19" r="1.5"/>
+            <circle cx="19" cy="19" r="1.5"/>
+          </svg>
+        </a>
+
+        
+        <a href="#" class="text-dark" title="Cart">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M5 7h14l1 13H4L5 7z"/>
+            <path d="M9 7V5a3 3 0 0 1 6 0v2"/>
+            <path d="M9.5 11.5c.8 1.3 4.2 1.3 5 0"/>
+          </svg>
+        </a>
+
+        
+        <a href="#" class="text-dark" title="Wishlist">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 20.5s-7.5-4.7-9.2-9C1.5 8 3.8 4.5 7.3 4.5c2 0 3.7 1.1 4.7 2.7 1-1.6 2.7-2.7 4.7-2.7 3.5 0 5.8 3.5 4.5 7-1.7 4.3-9.2 9-9.2 9z"/>
+          </svg>
+        </a>
+
+        
+        <a href="#" class="text-dark" title="Compare">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 12a9 9 0 0 0-15-6.7L3 8"/>
+            <path d="M3 3v5h5"/>
+            <path d="M3 12a9 9 0 0 0 15 6.7l3-2.7"/>
+            <path d="M21 21v-5h-5"/>
+          </svg>
+        </a>
+
+        
+        <a href="#" class="text-dark" title="Search">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="11" cy="11" r="7.5"/>
+            <path d="M16.5 16.5L21 21"/>
+          </svg>
+        </a>
+
+      </div>
+
+
+      </div>
+    </div>
+  </nav>
+  
+  <div id="carouselExampleIndicators" class="carousel slide" data-bs-ride="carousel">
+    <div class="carousel-indicators">
+      <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+      <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1" aria-label="Slide 2"></button>
+      <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2" aria-label="Slide 3"></button>
+    </div>
+    <div class="carousel-inner">
+      <div class="carousel-item active" data-bs-interval="2000">
+        <img src="./slider01-copy.jpg" class="d-block w-100" alt="...">
+        <div class="carousel-caption  d-flex flex-column justify-content-center align-items-start h-100 top-0 bottom-0 text-start text-black ">
+          <h5 class=" content text-secondary">SHOPBLOOM STORE</h5>
+          <h1 class="fw-bold text-secondary-emphasis">AUTUMN </h1>
+          <h1 class="fw-bold text-secondary-emphasis pb-4">& WINTER 2026 </h1>
+          <button class="btn btn-warning fw-bold">Shop Now</button>
+        </div>
+      </div>
+      <div class="carousel-item" data-bs-interval="4000">
+        <img src="./slider02-copy.jpg" class="d-block w-100" alt="...">
+        <div class="carousel-caption d-flex flex-column justify-content-center align-items-start h-100 top-0 bottom-0 text-start text-black ">
+          <h5 class=" content text-secondary">NEW FASHION</h5>
+          <h1 class="fw-bold text-secondary-emphasis">SPRING SUMMER</h1>
+          <h1 class="fw-bold text-secondary-emphasis pb-4">COLLECTION</h1>
+          <button class="btn btn-warning fw-bold">Shop Now</button>
+        </div>
+      </div>
+      <div class="carousel-item" data-bs-interval="2000">
+        <img src="./slider03.jpg" class="d-block w-100" alt="...">
+        <div class="carousel-caption d-flex flex-column justify-content-center align-items-start h-100 top-0 bottom-0 text-start text-black ">
+          <h5 class=" content text-secondary">NEW ARRIVALS</h5>
+          <h1 class="fw-bold text-secondary-emphasis">LOOKING FOR</h1>
+          <h1 class="fw-bold text-secondary-emphasis pb-4">THE BEST PRICE</h1>
+          <button class="btn btn-warning fw-bold">Shop Now</button>
+        </div>
+      </div>
+    </div>
+    <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="prev">
+      <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Previous</span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="next">
+      <span class="carousel-control-next-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Next</span>
+    </button>
+  </div>
+
+  <div class="container-fluid my-5">
+    <div class="row">
+      <div class="col-lg-5 col-md-6 col-12">
+        <img src="./fashion-1-women.jpg" alt="" class="h-100 w-100">
+      </div>
+      
+      <div class="col-lg-7 col-md-6 col-12 px-4">
+        <h1 class="text-center fw-bold pb-3 mb-4 border-bottom border-secondary-subtle ">For Her</h1>
+        <div class="row pb-3 g-3">
+
+          <div class="col-6 col-md-4">
+            <div class="card  text-center">
+              <img src="./card-1.avif" style="height: 250px; object-fit: cover;" class="card-img-top" alt="">
+              <div class="card-body">
+                <h6 class="product-title text-truncate">Stylish Cotton Hoodie </h6>
+                <div>
+                  <span class="new-price">1550.65৳</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+
+          <div class="col-6 col-md-4">
+            <div class="card  text-center">
+              <span class="sale-badge">58% OFF</span>
+              <img src="./card-2.avif" style="height: 250px; object-fit: cover;" class="card-img-top" alt="">
+              <div class="card-body">
+                <h6 class="product-title text-truncate">Female Long Sleeve Knits</h6>
+                <div>
+                  <span class="old-price text-decoration-line-through text-muted me-1">3226 ৳</span>
+                  <span class="new-price">1368৳</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+
+          <div class="col-6 col-md-4">
+            <div class="card  text-center">
+              <img src="./f4.jpg" style="height: 250px; object-fit: cover;" class="card-img-top" alt="">
+              <div class="card-body">
+                <h6 class="product-title text-truncate">winter windproof hooded</h6>
+                <div> 
+                  <span class="new-price">1,200.50৳</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        
+
+          
+          <div class="col-6 col-md-4">
+            <div class="card text-center">
+              <span class="sale-badge">58% OFF</span>
+              <img src="./card-5.avif" style="height: 250px; object-fit: cover;" class="card-img-top" alt="Cat Toy">
+              <div class="card-body">
+                <h6 class="product-title text-truncate">Warm Snowsuit Hooded</h6>
+                <div>
+                  <span class="old-price text-decoration-line-through text-muted me-1">5012৳</span>
+                  <span class="new-price">2105৳</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+
+          <div class="col-6 col-md-4">
+            <div class="card  text-center">
+              <span class="sale-badge">59% OFF</span>
+              <img src="./card-4.avif" style="height: 250px; object-fit: cover;" class="card-img-top" alt="Cat Toy">
+              <div class="card-body">
+                <h6 class="product-title text-truncate">Princess Girls Coat</h6>
+                <div>
+                  <span class="old-price text-decoration-line-through text-muted me-1">3306৳</span>
+                  <span class="new-price">1346৳</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+
+          <div class="col-6 col-md-4">
+            <div class="card text-center">
+              <span class="sale-badge">10% OFF</span>
+              <img src="./card-3.avif" style="height: 250px; object-fit: cover;"  class="card-img-top" alt="">
+              <div class="card-body">
+                <h6 class="product-title text-truncate">Premium Quality Cotton Hoodie</h6>
+                <div>
+                  <span class="old-price text-decoration-line-through text-muted me-1">1666.67৳</span>
+                  <span class="new-price">1500৳</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Banner 1 -->
+
+  <div class="container py-4">
+    <div class="row">
+       <div class="col-12 col-md-6">
+        <a href="#" class="d-block bg-light text-dark text-decoration-none p-5 h-100">
+          <div class="row align-items-center">
+            <div class="col-7">
+              <h3 class="fs-3 fw-medium mb-1">Mini backpack</h3>
+              <p class="text-body-secondary mb-0">Bags &amp; Accessories</p>
+            </div>
+            <div class="col-5 text-end">
+              <img src="./Screenshot_1.png" style="max-height: 100px" class="img-fluid" alt="Pink floral mini backpack">
+            </div>
+          </div>
+        </a>
+      </div>
+
+      <!-- Banner 2 -->
+      <div class="col-12 col-md-6">
+        <a href="#" class="d-block bg-danger-subtle text-dark text-decoration-none p-4 h-100">
+          <div class="border border-white p-4">
+            <div class="row align-items-center">
+              <div class="col-7">
+                <h3 class="fs-4 fw-medium mb-0">Big Sale</h3>
+                <p class="display-5 fw-medium mb-0">50% OFF</p>
+              </div>
+              <div class="col-5 text-end">
+                <img src="./Screenshot_4.png" style="max-height: 100px" class="img-fluid" alt="Blue-gray drawstring backpack">
+              </div>
+            </div>
+          </div>
+        </a>
+      </div>
+    </div>
+  </div>
+
+
+  <div class="container-fluid my-5">
+    <div class="row">
+      
+      
+      <div class="col-lg-7 col-md-6 col-12 ps-5">
+        <h1 class="text-center fw-bold pb-3 mb-4 border-bottom border-secondary-subtle">For Him</h1>
+        <div class="row pb-3 g-3">
+
+          <div class="col-6 col-md-4">
+            <div class="card  text-center">
+              <img src="./men1.jpg" style="height: 250px; object-fit: cover;" class="card-img-top" alt="">
+              <div class="card-body">
+                <h6 class="product-title text-truncate">Stylish Cotton Hoodie </h6>
+                <div>
+                  <span class="new-price">3550.65৳</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+
+          <div class="col-6 col-md-4">
+            <div class="card  text-center">
+              <img src="./men2.avif" style="height: 250px; object-fit: cover;" class="card-img-top" alt="">
+              <div class="card-body">
+                <h6 class="product-title text-truncate">Navy Color New Styile</h6>
+                <div>
+                  <span class="new-price">2300৳</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+
+          <div class="col-6 col-md-4">
+            <div class="card  text-center">
+              <span class="sale-badge">58% OFF</span>
+              <img src="./men3.avif" style="height: 250px; object-fit: cover;" class="card-img-top" alt="">
+              <div class="card-body">
+                <h6 class="product-title text-truncate">Red Dead Redemption 2 Hoodie</h6>
+                <div> 
+                  <span class="old-price text-decoration-line-through text-muted me-1">3226 ৳</span>
+                  <span class="new-price">1368৳</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        
+
+          
+          <div class="col-6 col-md-4">
+            <div class="card text-center">
+              <span class="sale-badge">58% OFF</span>
+              <img src="./men4.avif" style="height: 250px; object-fit: cover;" class="card-img-top" alt="Cat Toy">
+              <div class="card-body">
+                <h6 class="product-title text-truncate">Spider Web Red Graphic</h6>
+                <div>
+                  <span class="old-price text-decoration-line-through text-muted me-1">5012৳</span>
+                  <span class="new-price">2105৳</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+
+          <div class="col-6 col-md-4">
+            <div class="card  text-center">
+              <span class="sale-badge">59% OFF</span>
+              <img src="./men-5.webp" style="height: 250px; object-fit: cover;" class="card-img-top" alt="Cat Toy">
+              <div class="card-body">
+                <h6 class="product-title text-truncate">Thermal Fleece Quarter Zip Sweater</h6>
+                <div>
+                  <span class="old-price text-decoration-line-through text-muted me-1">3306৳</span>
+                  <span class="new-price">1346৳</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+
+          <div class="col-6 col-md-4">
+            <div class="card text-center">
+              <span class="sale-badge">10% OFF</span>
+              <img src="./men-6.jpg" style="height: 250px; object-fit: cover;"  class="card-img-top" alt="">
+              <div class="card-body">
+                <h6 class="product-title text-truncate">Wrangler Authentics </h6>
+                <div>
+                  <span class="old-price text-decoration-line-through text-muted me-1">1666.67৳</span>
+                  <span class="new-price">1500৳</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <div class="col-lg-5 col-md-6 col-12">
+        <img src="./fashion-1-men.jpg" alt="" class="h-100 w-100">
+      </div>
+
+    </div>
+  </div>
+
+  <div class="container-fluid bg-warning py-3 my-3">
+    <div class="row">
+      <p class="text-center fw-bold text-white m-0" style="letter-spacing: 1px;">UP TO 50% OFF THE ENTIRE STORE! - MADE WITH LOVE by <span class="text-decoration-underline">Moni Studio</span></p>
+    </div>
+  </div>
+
+  <!-- 50% off section -->
+
+   <div class="container py-5">
+      <div class="row g-4">
+        
+        <div class="col-md-4">
+          <h4 class="fw-bold mb-4">Top Rated</h4>
+          
+          
+          <div class="d-flex align-items-center mb-4">
+            <img src="./71XPw8AHSUL._AC_SX679_.jpg" alt="Product" class="me-3" style="width: 75px; height: 75px; object-fit: cover;">
+            <div>
+              <p class="mb-1 fw-semibold">Night Light for Kids</p>
+              <p class="m-0">
+                <del class="text-muted me-2">2,487.99৳</del>
+                <span class="fw-medium">1,990.40৳</span>
+              </p>
+            </div>
+          </div>
+
+          
+          <div class="d-flex align-items-center mb-4">
+            <img src="./toy-150x150.jpg" alt="Product" class="me-3" style="width: 75px; height: 75px; object-fit: cover;">
+            <div>
+              <p class="mb-1 fw-semibold">Tunnel Tube Cat Toys</p>
+              <p class="m-0">
+                <del class="text-muted me-2">1,990.40৳</del>
+                <span class="fw-medium">1,617.20৳</span>
+              </p>
+            </div>
+          </div>
+
+          
+          <div class="d-flex align-items-center">
+            <img src="./echo-dot.webp" alt="Product" class="me-3" style="width: 75px; height: 75px; object-fit: cover;">
+            <div>
+              <p class="mb-1 fw-semibold">Echo Dot Max</p>
+              <p class="m-0">
+                <del class="text-muted me-2">18,659.96৳</del>
+                <span class="fw-medium">15,176.76৳</span>
+              </p>
+            </div>
+          </div>
+        </div>
+
+        
+        <div class="col-md-4">
+          <h4 class="fw-bold mb-4">Best Selling</h4>
+          
+          
+          <div class="d-flex align-items-center mb-4">
+            <img src="./71dmVNBW8qL._AC_SY535_.jpg" alt="Product" class="me-3" style="width: 75px; height: 75px; object-fit: cover;">
+            <div>
+              <p class="mb-1 fw-semibold">Love Heart Birthstone Necklaces</p>
+              <p class="m-0">
+                <del class="text-muted me-2">13,200.00৳</del>
+                <span class="fw-medium">12,000.00৳</span>
+              </p>
+            </div>
+          </div>
+
+          <div class="d-flex align-items-center mb-4">
+            <img src="./71lbfPf1uUL._AC_SL1500_.jpg" alt="Product" class="me-3" style="width: 75px; height: 75px; object-fit: cover;">
+            <div>
+              <p class="mb-1 fw-semibold">Telescope for Adults</p>
+              <p class="m-0">
+                <del class="text-muted me-2">12,315.57৳</del>
+                <span class="fw-medium">10,947.17৳</span>
+              </p>
+            </div>
+          </div>
+
+          <div class="d-flex align-items-center mb-4">
+            <img src="./71UZa9rlICL._AC_UL480_FMwebp_QL65_.webp" alt="Product" class="me-3" style="width: 75px; height: 75px; object-fit: cover;">
+            <div>
+              <p class="mb-1 fw-semibold">Himovies Smart Mini Projector</p>
+              <p class="m-0">
+                <del class="text-muted me-2">24,755.54৳</del>
+                <span class="fw-medium">12,315.57৳</span>
+              </p>
+            </div>
+          </div>
+          
+        </div>
+
+      
+        <div class="col-md-4">
+          <h4 class="fw-bold mb-4">On Sale</h4>
+          
+          
+          <div class="d-flex align-items-center mb-4">
+            <img src="./51NE-jfWPpL._SX466_.jpg" alt="Product" class="me-3" style="width: 75px; height: 75px; object-fit: cover;">
+            <div>
+              <p class="mb-1 fw-semibold">Nourish & Hydrate Lip Mask </p>
+              <p class="m-0">
+                <del class="text-muted me-2">1,242.75৳</del>
+                <span class="fw-medium">993.95৳</span>
+              </p>
+            </div>
+          </div>
+
+          <div class="d-flex align-items-center mb-4">
+            <img src="./cosplay.avif" alt="Product" class="me-3" style="width: 75px; height: 75px; object-fit: cover;">
+            <div>
+              <p class="mb-1 fw-semibold">Reversible Cute Bunny Rabbit Plush</p>
+              <p class="m-0">
+                <del class="text-muted me-2">2,242.75৳</del>
+                <span class="fw-medium">1,989.15৳</span>
+              </p>
+            </div>
+          </div>
+
+          <div class="d-flex align-items-center mb-4">
+            <img src="./71VaXGNl5pL._AC_UL480_FMwebp_QL65_.webp" alt="Product" class="me-3" style="width: 75px; height: 75px; object-fit: cover;">
+            <div>
+              <p class="mb-1 fw-semibold">Waver Vibration Plate Exercise Machine</p>
+              <p class="m-0">
+                <del class="text-muted me-2">24,755.54৳</del>
+                <span class="fw-medium">21,023.55৳</span>
+              </p>
+            </div>
+          </div>
+          
+        </div>
+
+      </div>
+    </div>
+
+    <!-- last section -->
+
+    <div class="container-fluid py-5 bg-light-subtle border-top border-light-subtle">
+      <div class="container">
+        
+       
+        <div class="row align-items-center mb-5 gy-3">
+          
+          
+          <div class="col-md-3">
+            <a href="index.html" class="d-inline-block">
+              <img src="./Whats.jpeg" alt="Website Logo" class="img-fluid" style="max-height: 45px;">
+            </a>
+          </div>
+
+          
+          <div class="col-md-3">
+            <div class="d-flex gap-4 text-dark">
+              
+              <a href="#" class="text-dark">
+                <svg width="18" height="18" fill="currentColor" viewBox="0 0 16 16">
+                  <path d="M12.6.75h2.454l-5.36 6.142L16 15.25h-4.937l-3.867-5.07-4.425 5.07H.316l5.733-6.57L0 .75h5.063l3.495 4.633L12.601.75Zm-.86 13.028h1.36L4.323 2.145H2.865l8.875 11.633Z"/>
+                </svg>
+              </a>
+              
+              <a href="#" class="text-dark">
+                <svg width="18" height="18" fill="currentColor" viewBox="0 0 16 16">
+                  <path d="M16 8.049c0-4.446-3.582-8.05-8-8.05C3.58 0-.002 3.603-.002 8.05c0 4.017 2.926 7.347 6.75 7.951v-5.625h-2.03V8.05H6.75V6.275c0-2.017 1.195-3.131 3.022-3.131.876 0 1.791.157 1.791.157v1.98h-1.009c-.993 0-1.303.621-1.303 1.258v1.51h2.218l-.354 2.326H9.25V16c3.824-.604 6.75-3.934 6.75-7.951z"/>
+                </svg>
+              </a>
+              
+              <a href="#" class="text-dark">
+                <svg width="18" height="18" fill="currentColor" viewBox="0 0 16 16">
+                  <path d="M8 0a8 8 0 0 0-2.915 15.452c-.07-.633-.134-1.606.027-2.297.146-.625.938-3.977.938-3.977s-.239-.479-.239-1.187c0-1.113.645-1.943 1.448-1.943.682 0 1.012.512 1.012 1.127 0 .686-.437 1.712-.663 2.663-.188.796.4 1.446 1.185 1.446 1.422 0 2.515-1.5 2.515-3.664 0-1.915-1.377-3.254-3.342-3.254-2.276 0-3.612 1.707-3.612 3.471 0 .688.265 1.425.595 1.826a.24.24 0 0 1 .056.23c-.061.252-.196.796-.222.907-.035.146-.116.177-.268.107-1-.465-1.624-1.926-1.624-3.1 0-2.523 1.834-4.84 5.286-4.84 2.775 0 4.932 1.977 4.932 4.62 0 2.757-1.739 4.976-4.151 4.976-.811 0-1.573-.421-1.834-.919l-.498 1.902c-.181.695-.669 1.566-.995 2.097A8 8 0 1 0 8 0z"/>
+                </svg>
+              </a>
+              
+              <a href="#" class="text-dark">
+                <svg width="18" height="18" fill="currentColor" viewBox="0 0 16 16">
+                  <path d="M8 0C5.829 0 5.556.01 4.703.048 3.85.088 3.269.222 2.76.42a3.917 3.917 0 0 0-1.417.923A3.927 3.927 0 0 0 .42 2.76C.222 3.268.087 3.85.048 4.7.01 5.555 0 5.827 0 8.001c0 2.172.01 2.444.048 3.297.04.852.174 1.433.372 1.942.205.526.478.972.923 1.417.444.445.89.719 1.416.923.51.198 1.09.333 1.942.372C5.555 15.99 5.827 16 8 16s2.444-.01 3.298-.048c.851-.04 1.434-.174 1.943-.372a3.916 3.916 0 0 0 1.416-.923c.445-.445.718-.891.923-1.417.197-.509.332-1.09.372-1.942C15.99 10.445 16 10.173 16 8s-.01-2.445-.048-3.299c-.04-.851-.175-1.433-.372-1.941a3.926 3.926 0 0 0-.923-1.417A3.911 3.911 0 0 0 13.24.42c-.51-.198-1.092-.333-1.943-.372C10.443.01 10.172 0 7.998 0h.003zm-.717 1.442h.718c2.136 0 2.389.007 3.232.046.78.035 1.204.166 1.486.275.373.145.64.319.92.599.28.28.453.546.598.92.11.281.24.705.275 1.485.039.843.047 1.096.047 3.231s-.008 2.389-.047 3.232c-.035.78-.166 1.203-.275 1.485a2.47 2.47 0 0 1-.599.919c-.28.28-.546.453-.92.598-.28.11-.704.24-1.485.276-.843.038-1.096.047-3.232.047s-2.39-.009-3.233-.047c-.78-.036-1.203-.166-1.485-.276a2.478 2.478 0 0 1-.92-.598 2.48 2.48 0 0 1-.6-.92c-.109-.281-.24-.705-.275-1.485-.038-.843-.046-1.096-.046-3.233 0-2.136.008-2.388.046-3.231.036-.78.166-1.204.276-1.486.145-.373.319-.64.599-.92.28-.28.546-.453.92-.598.282-.11.705-.24 1.485-.276.738-.034 1.024-.044 2.515-.045v.002zm4.988 1.328a.96.96 0 1 0 0 1.92.96.96 0 0 0 0-1.92zm-4.27 1.122a4.109 4.109 0 1 0 0 8.217 4.109 4.109 0 0 0 0-8.217zm0 1.441a2.667 2.667 0 1 1 0 5.334 2.667 2.667 0 0 1 0-5.334z"/>
+                </svg>
+              </a>
+            </div>
+          </div>
+
+
+          
+          <div class="col-md-6">
+            <form class="d-flex gap-2">
+              <input type="email" class="form-control rounded-1 py-2 px-3" placeholder="Enter your email here">
+              <button type="submit" class="btn text-white bg-warning fw-semibold px-4 rounded-1" style="letter-spacing: 1px;">
+                SUBSCRIBE
+              </button>
+            </form>
+          </div>
+
+        </div>
+
+        
+        <div class="row gy-4">
+          
+          
+          <div class="col-lg-3 col-md-6 ">
+            <p class="mb-3">Agargao, Taltola, Dhaka</p>
+            <p class="mb-3">01327-913853</p>
+            <p class="mb-3">monishamithila17@gmail.com</p>
+            <p class="m-0">Monisha.Mithila.com</p>
+          </div>
+
+          
+          <div class="col-lg-3 col-md-6">
+            <ul class="list-unstyled d-flex flex-column gap-3 m-0">
+              <li><a href="#Delivery Information" class="text-decoration-none text-dark">Delivery Information</a></li>
+              <li><a href="#privacy Policy" class="text-decoration-none text-dark">Privacy Policy</a></li>
+              <li><a href="#Terms & Condition" class="text-decoration-none text-dark">Terms & Condition</a></li>
+              <li><a href="#Search Terms" class="text-decoration-none text-dark">Search Terms</a></li>
+              <li><a href="#Order & Return" class="text-decoration-none text-dark">Order & Return</a></li>
+            </ul>
+          </div>
+
+          
+          <div class="col-lg-2 col-md-6">
+            <ul class="list-unstyled d-flex flex-column gap-3 m-0">
+              <li><a href="#Customer Service" class="text-decoration-none text-dark">Customer Service</a></li>
+              <li><a href="#Privacy & Cookies" class="text-decoration-none text-dark">Privacy & Cookies</a></li>
+              <li><a href="#Terms & Conditions" class="text-decoration-none text-dark">Terms & Conditions</a></li>
+              <li><a href="#Best Seller" class="text-decoration-none text-dark">Best Seller</a></li>
+              <li><a href="#Manufactures" class="text-decoration-none text-dark">Manufactures</a></li>
+            </ul>
+          </div>
+
+          
+          <div class="col-lg-4 col-md-6">
+            <div class="d-flex justify-content-between border-bottom pb-2 mb-2 ">
+              <span>Monday - Friday</span>
+              <span>08:00 - 20:00</span>
+            </div>
+            <div class="d-flex justify-content-between border-bottom pb-2 mb-2">
+              <span>Saturday</span>
+              <span>09:00 - 21:00</span>
+            </div>
+            <div class="d-flex justify-content-between pb-3 mb-3">
+              <span>Sunday</span>
+              <span>13:00 - 22:00</span>
+            </div>
+
+           
+            <div class="d-flex justify-content-end gap-2">
+              <img src="https://wikimedia.org" alt="Visa" height="22" class="border px-1 rounded-1">
+              <img src="https://wikimedia.org" alt="Mastercard" height="22" class="border px-1 rounded-1">
+              <img src="https://wikimedia.org" alt="Discover" height="22" class="border px-1 rounded-1">
+              <img src="https://wikimedia.org" alt="PayPal" height="22" class="border px-1 rounded-1">
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </div>
+
+
+
+
+    <footer>
+      <div class="footer d-flex justify-content-between align-items-center border-top py-3">
+          <p class="py-3 px-5">&copy; 2026 – All Right reserved!</p>
+          <div class="d-flex gap-4 flex-wrap pe-5">
+            <a href="#Privacy & Cookies" class="text-decoration-none text-dark">Privacy & Cookies</a>
+            <a href="#Terms & Conditions" class="text-decoration-none text-dark">Terms & Conditions</a>
+            <a href="#Accessibility" class="text-decoration-none text-dark">Accessibility</a>
+            <a href="#Store Directory" class="text-decoration-none text-dark">Store Directory</a>
+          </div>
+      </div>
+    </footer>
+
+
+    <script src="./js/bootstrap.bundle.js"></script>
+</body>
+</html>
